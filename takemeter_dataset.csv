@@ -1,0 +1,551 @@
+text,label,notes
+"Read the 48 Laws of power immediately. You are breaking so many that you might find yourself performing on an island and then the company will have to let you go because of culture fit issues.trust me as someone who has been an entrepreneur for 17 years and hired and fired hundreds of people. You are my best case scenario and my worst nightmare.I want performers and I want people who are hungry however I don’t want people who become toxic even unintentionally or subconsciously to my culture. You could make me $10 million a year, but if you disrupt the harmony, I have to fire you. There’s no way around it. you need to get from I and transform that into we. From now on every single success that you have needs to be celebrated as a team and every failure that happens has to be your full responsibility.",grounded,
+"focus on small wins that make individual managers’ lives easier and make THEM look good. its ALWAYS trust first, modernization second.",platitude,
+"Anyone who does this immediately creates a bunch of coworkers who can’t stand them. It’s a fine line, on one hand you want to show your value, on the other hand you need to (mostly) fit in with the existing culture. We had somebody do this at my workplace and although they scaled it back a bit, nobody likes them or wants to work with them. Now other positions opened up and they openly expressed interest, while the hiring managers have openly but casually said there’s no chance whatsoever that they would consider anything that would result in them working closely with this person on a daily basis.",grounded,
+"Honestly, this is such a common trap for high performers, and it is almost always about office culture rather than your actual output. When you come in blazing, you unintentionally make the people who have been there for years feel like their process is outdated or that you are trying to make them look bad, even if that wasn't your intent at all. My best advice is to take a massive step back and start asking people for their input on things you're working on. It sounds counterintuitive when you know you have the right answer, but people are much more likely to support a project if they feel like they had a hand in it. Just slow down, focus on building some actual relationships, and stop trying to win every single battle immediately. It’s a marathon, not a sprint, and you need the team on your side to actually get anything done long-term.",grounded,
+"Alot of networking is also about staying in touch.Most people can have a good conversation at an event. But how often do we follow up with them months later? I keep a simple list of people I want to stay connected with and set reminders to check in periodically. Just a quick message every few months asking how they're doing or commenting on something they're working on. A lot of opportunities come from relationships you've maintained over time. The reminder system sounds a bit mechanical, but it's surprisingly effective.",grounded,
+"Show up with something useful, not just a request. That builds real connections.",platitude,
+"When I graduated from college during covid I did a ton of networking to help with finding a position in geology. No one was hiring then.
+
+I started reaching out to people on LinkedIn with my preferred job title or at companies I was interested in.
+
+It feels weird the first couple times you do it. But framing it as “I’m interested in a job like yours, I’m passionate about it because of X, can we set up an informational interview so I can learn more about what it’s like working in this role” being curious about them, the field, the company — it’s all reason enough for them to be interested in helping. They were in your shoes once.
+
+Some people will say no. But a lot will say yes.
+
+People you connect with, try to keep in touch with them when you can. Comment on their posts, etc. I had some people check in on me a year later.",grounded,
+"Visit your manufacturer in person, more often than you think you need to.
+
+A miscommunication on units almost cost us a critical milestone. I had to fly out and stand on the factory floor to translate specs correctly. That kind of problem only gets solved in person. Video calls feel sufficient until something is on the line.
+
+Showing up changes how seriously they take your project. You go from another founder on email to the person who actually shows up. That changes their internal prioritization in ways you can't measure but you feel in response times and quality of runs.",grounded,
+"The cheapest engineer is never the cheapest option.
+
+Early in our build I tried to save money by hiring a freelance EE. He took $3,500 and 6 months and delivered nothing usable. The team that finally took us to production ready had real hardware experience and built more in a few months than the freelancer did in over a year.
+
+The math on cheap labor only works if the work gets done. If it doesn't, you've paid twice. For anything specialty, paying for someone who has done it before is always cheaper than teaching someone on your time.",grounded,
+"The language gap is real even with great translators.
+
+Spec sheets, BOMs, and technical drawings need redundant communication channels. Document every decision in writing, follow up verbally, then confirm in writing again. The miscommunication that brought me back to Taiwan was a single unit mismatch buried in a doc nobody flagged. That kind of thing compounds.",grounded,
+"Pick your manufacturing geography for operational fit, not for the popular narrative.
+
+The factories I work with in Taiwan are scaling, not contracting. Suppliers are signing multi-year contracts. The behavior of actual economic actors in the region is the strongest signal of how those actors assess risk.
+
+There are real reasons to consider geographic diversification (India, Vietnam, Mexico) but those decisions should be based on supply chain fit and operational quality, not on narratives that don't fully match what's happening on the ground.
+
+Here's what the process was like firsthand: https://www.youtube.com/shorts/EcGglBA3vn4",grounded,
+"Materials science problems take longer than electronics problems.
+
+If your product depends on integrating multiple materials with conflicting properties, hire the materials expert before the EE. That constraint dictates everything else. The 4 years we spent solving our integration challenge wasn't because the electronics were hard. It was because the materials were fighting each other and we hadn't put the right kind of brain on it early enough.",grounded,
+"he factory floor moment.
+
+I got to watch our product get made at scale for the first time on this trip. After years of CAD, prototypes, and engineering reviews, standing on a line watching units come off it is hard to describe if you haven't built physical hardware. The gap between years of designing in software and seeing the actual thing is what makes hardware brutal and worth it at the same time.
+
+If you're early in a hardware build and questioning whether the years of iteration is worth it, the moment on the line makes it worth it. You just have to get there.
+
+I filmed parts of the trip including the factory and the conversations I had on the ground. Short video is on my profile if anyone wants to see what overseas manufacturing actually looks like for a small hardware startup.",grounded,
+"That's a delegation, processes and management problem.
+
+You built a job not a business.
+
+A business should run without you.
+
+Next step, look at what small task you can delegate, or optimise.
+
+Slowly give more tasks to other people or cut whats unnecessary.
+
+In a year from now you can have a real business that runs itself.
+
+Happy to chat as I've done this with plenty of agency owners but basically you need to transition from being self employed to actually having a business.
+
+Or - just make it more efficient and balanced.
+
+I ran my consultancy working 20 hours a week whilst travelling last year.
+
+All it took was 1 VA for 2hrs a day and some automations.
+
+You don't need and should not do everything yourself. Your time is more valuable.",grounded,
+"If you have good clients, look at trying to sell yourself/agency to another larger one. You might be able to get a small cash sum, as well as negotiating an N-year guaranteed contract.",platitude,
+"Sell it, take up to a year off, then find something new to do. Don't quit. Sell.",noise,
+"I’m doing both. Ten year old agency and took a corp consulting job. I have a good team running the agency and I’m loving the big company problems we get to work on. My agency was struggling for years so this was self preservation in many way, but our business is up now - maybe I was holding us back haha",platitude,
+"If consistent load is still there after bootstrapping, sounds like you're not building self sustainable business, rather being high efficient employee.",noise,
+"ongratulations for your accomplishment! I’m a few decades ahead of you.. started a couple of years after college and scaled at my own pace. Design > Marketing.
+
+Start looking for your team and they will show up. I found my first about 10 years ago. 2 devs. I’m still wearing designer and many other hats.
+
+The difference in workload and peace of mind is huge. I have not found someone to handle SM they way I can yet, but still looking - not core offering but definitely a bonus.
+
+I knew early I wasn’t wired for the 9-5. The years went by so quickly! I’m very grateful for hanging on. My clients are amazing. We have strong trust and communication which is 50% of the work. I also have hobbies outside of work and free time. This took decades to build.",grounded,
+"I get it - when i was in corporate - my free time, WAS my free time. My leave - i didn't have to think about work. Running a business is just non-stop... You're not doing the wrong thing if you are make a decision on what works best for you.",grounded,
+"Mistake #1: I became a building addict.
+This AI thing - it mesmerized me. As a passionate learner and who have extensive curiosity, I was actually drown in this AI era. the logic, the magic, the newness of it.
+With no tech background, every tutorial I opened cracked open ten more.
+I fell in love with building. And forgot the whole point was to ship and get real human beings into my product.",grounded,
+"Mistake #2: I buried the one skill I already had.
+The irony? I'm a marketer. Years of it.
+But I was so dazzled by the skill I didn't have — building — that I ignored the one I did.
+Well yeah of course, you should back up skills you're not good at for some point.
+But the problem was I was busy becoming a mediocre engineer instead of using skills and knowledge I already have - all I've been stacking (knowledge, skills, experiences) set there with no use.",grounded,
+"Mistake #3: I hid behind ""quality.""
+I came from team work, where nothing shipped until it was polished. Solo, that bar became a hiding place. I spent months perfecting things no one would ever see.
+5 products. And nobody knew I existed. (well some free users, yes - but no paying customers)",grounded,
+"Bro, market your stuff, stop being down on yourself and get out there and get it!",platitude,
+"Start with DIY. Read 'Rich Dad Poor Dad' by Robert Kiyosaki. Learn the entrepreneurial mentality! Business is simple: you have a problem and I have a solution. If you are happy to pay for my solution then that's a business deal. If not, that's a hobby. Hobby means spending my own money - not good business deal 😎 Most important skill for an entrepreneur is Communication. Learn to talk with people face to face. Go out, visit markets, conventions, business circles, etc. Check what's free with the chambers of commerce near you. Same with business incubators.  A mentor will benefit you only and only after you have built yourself a solid base of understanding what you want, how it works, who you are, and how to communicate with people. A mentor will 'adopt' you only if you have potential. As long as you can't show that potential because you still don't have the answers to the above, a mentor will most likely not show up for you. Do the work, first. When you will be ready then a mentor shall appear - natural laws of attraction 😊 . Good luck!",grounded,
+"All human skills are acquirable. Just start from any point and go through it. For example, start watching some YouTube videos about communication in general. About public speaking. About self-motivation. Once you have learned a bit of the lingo it's time for a sustained learning program. Check online courses. Check local courses. Go for the affordable prices. Free, ideally, but later you will need to cash out for some top end ones. You learn to talk with others, to listen to them. By listening you actually develop your ability to understand the problems of others. And those may be your businesses opportunities.",grounded,
+"I wrote an online communications course, you're welcome to beta test: https://midombot.com/b1/plp/R6c274d1ec91545daac0dbf0b2ba6fa51fw0zPSI
+
+FWIW, it is less about AI than that intro animation suggests, it is all about effective communications, and from an entrepreneurial mindset.",noise,
+Try mentorcruise.com That is where I found my mentors for my startup.,noise,
+"Mentors can be extremely beneficial, but it seems like genuine ones are challenging to come by.",noise,
+"You can apply to idea-stage, find-your-cofounder programs, meet and talk to mentors and develop a feeling of who is a good mentor, who is not as much. As you move forward with ur entrepreneurial journey, the instance where you come across mentors, will happen a lot more.",grounded,
+"From what I have seen, best mentors often come from genuine connections with people who are a few steps ahead of you. When that's not possible, books and other resources can still teach you a lot. What's been the most helpful for you so far?",grounded,
+"By building something first. People don’t mentor ideas, they mentor momentum.",platitude,
+"The people who ended up mentoring me weren't people I cold-emailed asking ""will you be my mentor?"" That approach almost never works. It happened naturally after I kept showing up to the same industry events, asked thoughtful questions, and followed up with something useful after conversations.
+
+A few things that helped: joining communities where experienced operators hang out (not just other early-stage founders), offering value before asking for anything, and being specific about what you're trying to figure out. Nobody wants to mentor someone with vague goals, but most people are happy to give 20 minutes of advice on a specific problem.
+
+Also worth considering: you probably need multiple people at different stages, not one perfect mentor. Someone who's two or three steps ahead of you is often more useful than someone who built a billion-dollar company decades ago.
+
+The relationship builds itself when you're genuinely curious and respectful of their time.",grounded,
+"I have mentored dozens of entrepreneurs and small business owners. I had some sort of connection with each one of them prior to mentoring them, and even then I would only invest my time if I reallly liked them or their idea/business. Anyone worth having as a mentor is going to value their time too much to invest in some random person that they do not know. Network. Get to know people.",platitude,
+"I think the best mentors usually come from building relationships first, not just asking someone to “be my mentor” right away. I’d look for people who are already doing what you want to do, follow their work, engage thoughtfully, and ask one specific question instead of a broad request. Local founder meetups, LinkedIn, alumni groups, startup communities, and even customers/older business owners can be good places to start. Also, sometimes the best mentor is not one person, but a few people who each help with a different area.",grounded,
+I have found that frequently the journey starts by asking the right question. Then following that up with the next right question. This generally gives you direction.,platitude,
+"expected the long hours. I expected the money stress. I expected to be bad at sales.
+
+What I didn't expect was how quiet it gets.
+
+You quit your job and tell everyone you're starting something. For about 3 weeks, people ask how it's going. They're excited for you. They share your posts. Your group chat sends encouraging memes.
+
+Then it goes quiet.
+
+Not because they stopped caring. Because there's nothing for them to react to. You're not shipping a feature every day that they'd understand. You're not announcing funding. You're just… in it. Talking to 5 prospects who all said ""interesting, keep me posted."" Fixing a thing nobody asked you to fix. Wondering if you're building the right thing. 
+ What's actually helped me:
+
+    Two calls a week with the same founder friend, no agenda, just ""what are you working on this week and what are you stuck on."" We don't try to solve each other's problems, we just witness each other doing the work.
+
+    Writing a Friday email to myself with three columns: what I shipped, what I learned, what's pulling at me. Forces me to notice progress that's invisible from the outside.
+
+    Telling my partner the truth about how it's going instead of the marketing version. Took me 6 months to realize the marketing version was making the silence worse, not better.",grounded,
+"I live by a motto. ""Nobody gives a fuck.""
+
+About what? My company. My product. My success. My failure.
+
+I don't give a shit either (at least I try to, I'm human so it's impossible not to.) But still, it makes everything a lot more manageable when you strip away the validation seeking and don't indulge in it.
+
+I used to keep a business journal when first building. It helped with some of the things you describe. At this stage , almost 5 years in, I probably only write 1 or 2 entries a year.",platitude,
+"Yeah the silence is brutal honestly. People talk a lot about hustle and stress, but not enough about shipping something then hearing almost nothing back for weeks. That emotional gap comes up constantly in Leadline threads too.",platitude,
+"Just relax and accept the fact that there are a few Billion more people on this planet and therefore the competition for coming with paradigm shifting ideas is acerbe ... When your turn will come you will know it and the only thing you can do until then is to learn as much as possible, cross-fields. Good luck!",platitude,
+"Idea anxiety kills good ideas. There are so many people who got it without actively thinking about it. You need to connect dots in a creative way to get a good idea. And you need to enjoy the process to get a good idea. Building projects and seeing that these solutions were developed before can help you to look one or two steps further. If you see an idea is invalidated this is often because of an issue or limitation, which can also be a good checkpoint for better ideas.",grounded,
+For the longest time although I’d be having ideas they never felt good enough for me to jump boat and commit to them. Then one day an idea felt small enough that validating it and taking the first baby steps would be too small not to do it. Getting things in motion and moving from one step to the next felt much more rewarding and educational than just thinking about big ideas!,grounded,
+"Small ideas are best as you can test them through low-stakes experiments without much risk.
+
+You really do not need a revolutionary idea. Many successful businesses started with something where they literally questioned ""why is this always done in this weird way? There must be a better way to do it"". Rather than looking for ideas, look for problems that need solving, for example, weird workarounds that people (even yourself?) are currently using and always getting frustrated. Now, there might well be a reason why this hasn't been solved yet (e.g. problem not painful enough or too expensive to solve for the number of people who'd benefit), which is where the speaking to people who are likely to have this problem comes in. Having said this, you should not be telling them about a solution you have in mind (they will just be nice and tell you how amazing your idea is - that's not demand testing). Instead, ask them in detail what they are currently using and how ""painful"" it is, and what they'd have liked instead (in their words).
+
+Ideas by themselves are pretty meaningless. Look for problems worth solving. It is too easy to fall in love with an idea, or an ""in-your-head"" solution, but you should approach this more as falling in love with the problem first.",grounded,
+"Many entrepreneurs spend years thinking they need a unique idea, then end up succeeding with a better version of something that already existed",platitude,
+"The anxiety might be coming from treating ideas as something you need to invent rather than something you discover.
+
+Most of the founders I've seen succeed weren't sitting around brainstorming. They were building, working, selling, talking to users, and eventually noticed a problem that kept showing up.
+
+Also, an idea being ""built already"" isn't necessarily a reason to discard it. There are thousands of successful companies selling versions of things that already existed. The hard part is usually execution, not originality.",platitude,
+"Start with the users you want to serve. If you pick a well defined group, they will have problems you can address. Best to start with a very small and specific group; this will make the problems easier to choose from, and will help you to find an under-served niche.",grounded,
+"Idea anxiety is common. The real shift happens when you start solving problems you actually have. If you want to check if your ideas have real demand, Rankpad can help you see where your product might rank in AI answers against competitors. rankpad.app",grounded,
+"I was in the same spot where every payroll demo started sounding the same after a while. What got me to switch and chooes Priority Payroll was that it focused on the stuff I cared about. The setup was straightforward, pricing was easy to understand from the start and I wasn't worried about getting stuck waiting for support if something came up. After a few payroll cycles it just became one less thing to think about which was what I wanted in the first place",grounded,
+"We switched to Gusto a couple years ago and it's been solid for us. The automatic tax filings alone saved me a ton of headaches, and onboarding new hires is way less painful now. The employee self-service portal also cut down on the ""can you send me my pay stub"" emails. Not perfect for everything, but for a small team it covered payroll, benefits, and basic HR without us needing separate tools. Worth a look if you're still deciding.",noise,
+"Read Discipline is Destiny by Ryan Holiday.
+
+I’m 42 and in a similar place. I’ve worked hard. Made responsible financial decisions. Business is healthy and profitable. I don’t work like I used to and part of me feels guilty. The other part says the Dave Ramsey quote “live like no one else today so you can live like no one else tomorrow.”
+
+Well, I’ve arrived at tomorrow. So if I keep working like a dog then what was the point of killing myself for the last 20 years?
+
+Establishing a healthy work-life balance is a GOOD thing. A lot of entrepreneurs become workaholics, consumed by their identity as a business owner, forever chasing more and more money.
+
+I wouldn’t say “don’t feel guilty”. a measure of guilt and self reflection aren’t bad. Manage it rationally. Make sure you are maintaining performance.
+
+There also probably a bit of “it’s just 40” going on. I think we get to a point where we just start to chill out in the same way a 5 year old lab calms down.",grounded,
+"I think a lot of entrepreneurs tie their identity to being busy, so when the business finally reaches a point where it doesn't need 60-hour weeks, it can feel uncomfortable rather than rewarding. If the company is thriving, your team is succeeding, and you're hitting your goals, that doesn't sound like laziness. it sounds like you've built something sustainable. Working fewer hours isn't necessarily a sign of declining work ethic; sometimes it's evidence that all those years of hard work actually paid off.",grounded,
+"Budget just amplifies bad decisions faster. The real bottleneck is knowing where your customers actually find you, which is exactly the visibility gap Rankpad.app helps track.",noise,
+"the research spiral is so real, i went through something similar with a project and ended up paralyzed by too many ""good"" options
+
+for clothing brands specifically, what i've seen work early on is putting budget behind one or two micro-creators rather than spreading thin across multiple channels. not the ones with millions of followers, but people with maybe 10k to 50k who actually talk to their audience like real people. the conversion tends to be better because their followers actually trust what they say, and you can negotiate more creative deals when they're not drowning in brand requests
+
+the trap with SEO and paid ads early is that SEO takes months to show anything, and paid ads can eat budget fast if you don't already know what messaging works for your audience. influencer content at least gives you reusable creative assets even if a particular collab doesn't blow up
+
+my honest suggestion is pick one channel, run it hard for 60 days, see what the data tells you, then layer in the next thing. trying to do everything in month one is how budgets disappear with nothing concrete to show for it",grounded,
+"What got things moving for me was joining conversations where my potential customers already hung out, especially on sites like Reddit and LinkedIn. I found that listening first and joining threads where people needed my product worked faster than ads or cold outreach. There are tools like ParseStream that surface those discussion opportunities in real time so you can jump in when it matters most.",platitude,
+"This is a really common shift, once you have budget, the constraint becomes focus instead of money. For most small clothing brands, the first thing that actually shows real traction is usually either short-form content (TikTok/IG Reels) or small creator/influencer seeding, because it gets your product seen in a way ads often can’t at the beginning. Paid ads tend to work better once you already have proven creatives and some organic signals. SEO is solid long-term, but it’s usually slow for apparel unless you already have strong brand search intent. The brands that break through early usually pick one channel, test aggressively, and only scale what shows actual conversions instead of spreading budget across everything.",grounded,
+"for me it was content before anything else. not because it gave the fastest results but because it helped me figure out what people actually cared about.
+
+i look at marketing the same way i look at trading. when you first get some capital the temptation is to do everything at once. ads influencers SEO email marketing. but spreading money across too many things makes it hard to know what is actually workin.
+
+the first thing that gave me useful feedback was posting consistentlly and paying attention to what people engaged with. once i saw certain styles products or messages getting attention then spending money on promotion felt a lot less like guesing.
+
+a lot of people talk about big wins from ads but i've also seen plenty of founders burn through budgets because they tried to scale before they had a message that resonated.
+
+if i had to start over i'd probablly invest in content and creator partnerships first. not huge influencer deals just smaller creators whose audience matches the brand. the data might not look as clean as ad reports but it can tell you pretty quicklly whether real people connect with what you're selling.",grounded,
+"Just start with meta ads (or google ads). Then, once you get that dialed in, start doing some organic posts on IG. I pay an agency $2k/mo to help with my meta ads and marketing strategy.",noise,
+"Paid ads and SEO usually work best after you already have some winning products and messaging. Early on, they often just amplify confusion if you don’t know what converts yet.",platitude,
+My superpower as an entrepreneur is the 20 years of experience I have in sales and sales leadership. Selling well comes down to this: make them think it was their idea. The best sales people will do this. What you described is one of the best ways to do that.,platitude,
+"This is so true in my work too. When I stopped trying to sell features and started asking about their pain points , everything changed. Got me thinking about how I approach prospects now - the ones who do most of talking are usually the ones who end up buying",grounded,
+This is an excellent example of Marketing 101....or WIIFM (What's In It For Me?)...you simply dealt with the needs of the buyer instead of your own needs...that makes all of the difference...thanks for sharing the story.,platitude,
+"It comes down to the age old adage; we have one mouth and two ears, use them proportionately.",noise,
+"Really good advice, we did the same. Listening to your ICP has to be the fastest way of gaining trust and helping them choose your service. A lot of people just keep pitching and pitching and pitching but letting the client talk does the most benefit.",grounded,
+Dear lord. Shutting up enough to actually listen to your customer isn’t groundbreaking.,noise,
+"In my consulting work, appart from corporate I also had SMEs as clients. With some of them I spent days at the time talking with most of their employees. [Up to 150 people can be done within a week if done properly.] In most cases, the floor level actually had better understanding of operational issues than their C levels . To me it was always a matter of asking upfront what would they improve and then I would shut up and listen...",platitude,
+"Most of the time, you don't have to; eventually, they know the purpose of your visit and ask you themselves. It's just that they don't want you to pitch them because most salespeople are already pitching their product to them, and when you don't push your product and listen to them. It hits them differently; this is where a smart salesperson wins and builds a long-term relationship.",grounded,
+"That's a good lesson. I’ve found the best conversations usually start when you stop leading with what you offer and start asking what is actually slowing the other person down. In my experience, people will tell you where the real gap is if you give them space. It might be hiring, operations, support, process, capacity, or something they have been working around for months. Once you understand that, the solution becomes a lot clearer. The goal is less about pitching and more about helping them solve the right problem.",grounded,
+"OL, nah man.
+
+Everyone trying to sell their style/training/""silver bullet selling method"" all say the same dumb shit that nobody wants to hear: ""what keeps you up at night?""
+
+Straight up BULLSHIT, saying this dumb, tone deaf crap",noise,
+"Go to Entrepreneurs
+r/Entrepreneurs
+•
+6d ago
+Exciting-Rooster9505
+The best closer I ever worked with almost never asked for the sale
+
+Worked with a guy years ago in sponsorship sales. I used to think he lacked killer instinct because he never really pushed.
+
+Then I started paying closer attention.
+
+By the end of his meetings, there wasn't much of a decision left to make. He'd already addressed every concern before the prospect even raised it. They could picture themselves working with him. Yes just felt like the obvious next step.
+
+He probably spent less time actually ""selling"" than anyone else in the office. And he consistently outperformed everyone.
+
+It changed how I think about closing. If I'm leaning hard on a technique at the end, I've usually missed something earlier in the conversation.",grounded,
+"This is such a good observation because it flips the whole thing on its head. The best salespeople I've known were the same way, they basically made the decision feel inevitable by the time you got there instead of trying to muscle you into something. Did this guy have a particular framework for how he mapped out objections before they came up, or was it more just like he listened so well that he naturally anticipated what would matter to each person.",grounded,
+"Honestly, I think it was less about a framework and more about experience.
+
+He'd sat through hundreds of meetings and knew where the bodies were buried. He could almost predict the objection before the prospect even knew they had it.
+
+The interesting thing was he rarely answered objections. He prevented them.
+
+If implementation was likely to become an issue, he'd casually walk through the onboarding process halfway through the meeting. If price was going to sting, he'd spend 20 minutes building value before a number was ever mentioned.
+
+It was almost like watching a chess player who was always three moves ahead.
+
+By the time he got to the ""close,"" there wasn't really anything left to close.",grounded,
+"Real closing happens in discovery. By the pitch, they’re already sold or you lost.",noise,
+"Yeah, sounds like he mastered the art of anticipation. If you know what concerns might pop up and tackle them before they become issues, it really shifts the vibe. Selling’s way more about guiding than pushing, for sure.",platitude,
+"My favorite online company started sending me daily emails (sometimes twice a day).. I send them to my spam folder. If they only sent 1-2 per week, and only when they had a new product or sale, I'd probably read them.",platitude,
+"I sell services and bots on discord. From communitiy building to closing sales one thing I have learned time and time again, and will continue to learn until it sticks, is patience. Even the best products can be ruined by impatience.",platitude,
+"Learned embarrassingly late that ""networking"" just means being genuinely curious about what other people are working on, spent years dreading it for no reason",platitude,
+"Only just last year, aged 43, realised that just because in your head it seems that A (substitute with a service solution you tried to offer) will revolutionise a particular group's B (substitute with assumed A's pain), it does not automatically mean that those people will accept A, or will even think they have a problem with B. Even when you know (or you think you know) that group of people really well, because you were once one of them.",platitude,
+"Whether original or ""boring"" ideas, I've learnt the hard way that they still need to be validated, and not just through surveys and chats (where people will usually be nice saying ""Great idea, go for it!"") but asking for an actual sale, or at least observing what the people with the pain that your service/product would be solving are ALREADY buying to ease that pain (and whether they consider it a real pain or a discomfort or merely a nuisance that they've just learnt to live with - real pains have shorter customer journeys!).",grounded,
+"I am 27 and here’s what I have learnt :
+
+    Completing tasks on time.
+
+    Discipline is the key.
+
+    Learn to observe people and don’t get attached to anyone.
+
+    You are never too late.
+
+    Keep it Simple.",noise,
+"y last ""business"" was rather a freelance arbitrage in different areas of digital marketing. since about 7 months I've been involved into own projects, vibecoding and constantly learning again. On one hand I don't want to work as a freelancer anymore, on the other now I completely feel what my customers usually felt - lots of preassure and hard work and well, yes, lots of learning. but one feeling I'm also coming to realize is that majority of my career I was pretending to learn on other businesses cases and people were paying me money for it - nice isn't it. well, I feel like I'm starting from scratch from time to time. feel like I'm ready for the new level but still have to experience a bit of a pain as karma from the past.",platitude,
+"GOOD business owners know how to handle their business A-Z. GREAT business owners know who to team up with and delegate the work.
+
+Both of them make mistakes. But the one who pays with their money and saves their time eventually recovers quicker than the one who paid with their time.
+
+Delegate the most important part of your business. Be a part of it but more like a captain who just approves the decisions.",grounded,
+"Mobile apps. I sold my app studio (20+ apps) for $800K and that’s what got me to $1M
+
+Every app I built was inspired by one that was already working. I never built an app unless I was confident it would work
+
+If you build something knowing there is already demand and that a similar product is doing very well, your chances of failing drop massively
+
+If I had to start from scratch today, I would do exactly the same. Nowadays it’s even easier to find apps to get inspired by thanks to huge databases like Appkittie or Sensor tower
+
+There is still a lot of potential in the app market",grounded,
+"ick out a common skill set that you developed in the last 10years and think who/which org would value that?
+
+Apart from that, this sounds like fitting a square peg in round hole, so maybe connect with startup accelerators and pitch ideas to find your tribe? One believer co founder or a group of people to support you can also provide a stable base from which to rebuild.",noise,
+"I think you have more valid experience than you think you do. You have spent years speaking to people. You enjoy taking a product to market.
+
+Your friend is right, and your own instincts - position yourself as a connector, sales person or product manager and that will give you the chance to do the things you enjoy - developing a product and seeing it to market.
+
+Maybe try to find a sales job that won't take too much of your free time so you can continue to develop your own products on the side.
+
+Now, hopefully the family and relationship issues are behind you and you can focus on the career.",platitude,
+"What keeps me going is knowing I am in control of my destiny for greater or worse. It hasn’t always been good and could be bad tomorrow, I remind my self it’s the roller coaster ride I enjoy the most. The joy of winning and the challenge of working my way out of the impossible are what keep me motivated.
+
+I also have great mentors when shit hits the fan I go to them for advice, no way I would have made it this far without help from others.
+
+Lastly my wife knows I hate working for others. if I get to down she asks me nicely if I want to go find a job. She knows that will motivate me to solve whatever issue is in my way. Not sure your mentality but the few times I actually gave up it was when I thought of working for someone else that often becomes my final motivator. Hope you figure it out! Message me if you need to.",platitude,
+"Go to Entrepreneurs
+r/Entrepreneurs
+•
+1mo ago
+Remarkable-Pair8389
+I bootstrapped a $100M company. Here are the delegation mistakes I made in year 1 that cost me heavily in year 5.
+
+Scaling YML to $100M+ revenue without VC funding meant every mistake came directly out of my own pocket. Delegation was the hardest lesson to learn.
+
+My first mistake was delegating tasks instead of outcomes. I used to tell people to send an email, when I should have told them to make sure the client felt prioritized. I also had a massive hero complex. I assumed doing it myself was faster, and it was until we hit 50 people and I became the bottleneck that almost killed the company.
+
+When I finally hired an EA, I didn't give her a framework for how I think. I expected her to read my mind, which is a setup for failure. I was also embarrassed by my inbox and tried to hide my disorganization. Your assistant needs to see the mess to fix it. If you hire someone, let them see how bad it is.",grounded,
+delegation is wild when you're used to controlling everything - took me way too long to realize my perfectionism was actually making everything worse,platitude,
+"Tasks vs outcomes is the obvious one. The harder one is what the hero complex costs after you fix it.
+
+By the time most founders stop being the bottleneck, they've trained their team to wait for them.
+
+Fixing the delegation habit is fast. Rebuilding a team's confidence to decide without you takes much longer - and that gap is where a lot of the year 5 damage actually comes from.",platitude,
+"Rule of thumb, if u can delegate to someone 70% as good do it, then coach them up Yes outcomes more than babysitting tasks People want to think, but asked to too less often",platitude,
+"We hit that point too, spreadsheets stop being the system and start becoming the bottleneck. Switching to one shared CRM as the “source of truth” made the biggest difference, even more than any fancy tooling.",platitude,
+"It will be a game changer. I’ve used a few along my journey. Hubspot was good, but the cool features became too expensive as I grew. I’ve also used Close.com and Pipedrive both were ok as well. But I decided last year to give Go High Level a go. It’s been pretty cool for a very nominal fee. $99.00 per month for unlimited seats. It also does my email automations and social media scheduling. It also allows us to text our clients. I also have a chatbot from it connected to my website. All of this for the same fee. It is a very robust and somewhat complex system, but now that we’re all set up, I’m very pleased with it.",platitude,
+"Time to upgrade for sure! Start by listing out requirements, and taking the time to document SOPs. Implementation when done right is going to really benefit your company. If done incorrectly, or to fast, it will be an expensive endeavor, and result in many issues down the road. Take it slow. Talk with experts, get the software from 3 layers. You got this. If you ever want to chat. I’m hear to listen",grounded,
+"Our turning point came when the business grew to the point where spreadsheets weren’t just messy — they were actively generating costs in Staff ‘toolbox time’. Customer information was scattered across emails, notes, shared drives, filing cabinets and staff memory. Every handover created risk, and every exception created delay.
+
+We stepped back and mapped the entire
+business activity lifecycle end‑to‑end:
+
+Compliance and Business rules.
+
+Primary enquiry
+
+Client card data / occupation
+
+Jobs that needed doing and an allocated and need to be done management view
+
+Job workflow • Documentation • Follow‑ups • Income per job and cost to do that job
+
+Management reporting, staff performance and many instantly viewable displays were collated from data. We can even hit a button to go to the client's website or street map view of the clients addresses.
+
+From that data, we built a single
+Practice Management software system that enforced business rules for all work done. Every external contact was logged in a Primary Enquiry module, searchable by person or organization. Each job has a Job Folio with a business‑rules ‘path of action’ every step recorded, every document attached, every email linked, all automatically time‑stamped. All of it is viewable in each job done for that client.
+
+The system showed which staff member was allocated to each job, displayed all uncompleted jobs to match workload to resources, and generated management reports directly from the data. It even
+handled future contact dates so account managers never missed a follow‑up.
+
+Once everything lived in one source of truth, customer and staff experience improved automatically: faster responses, fewer mistakes, consistent service, and nothing slipping through the cracks.
+
+General expenses for staff time dropped dramatically and have been stable ever since.
+
+My biggest lesson: don’t try to fix spreadsheets with more spreadsheets. Map the process first, then build or choose software that assists workflow",grounded,
+"the hardest part for most owners I've talked to isn't the captions, it's knowing what to even film or photograph in the first place
+
+a tool that solves the ""what do I post about today"" problem might be more valuable than the caption generator itself",platitude,
+"consistency is the real killer, not creativity
+
+most owners I know can come up with ideas, they just can't show up every single week when there's a full business to run at the same time",platitude,
+"restaurant owner here. honestly coming up with captions isn't usually the hardest part. it's figuring out what to post in the first place.
+
+most weeks we're busy running operations, handling staff issues, inventory and customers. social media ends up being whatever we can throw together at the last minute. a month of captions would save some time but i'd probably need help with content ideas, photos, offers and timing too. that's actually something i learned from looking into dineline. they focus a lot on connecting marketing efforts back to actual restaurant growth instead of just pushing out more posts. i think that's where a lot of owners struggle.
+
+the problem is definitely real but i think content planning is bigger than captions alone.",grounded,
+"From working with small service businesses, the hardest part is never the captions, it’s consistency. Most owners post 3 times, see no results in 2 weeks, and quit. The ones that stick around long enough to see traction are the ones who’ve removed themselves from the content creation process entirely, whether that’s hiring someone or automating it. The “does it sound human” problem is real but it’s secondary to just showing up every day.",grounded,
+The price question is tricky because most owners won't pay much until they've seen it actually save them time. A free trial that generates a real month of content for their specific business would probably convert better than any pricing page,platitude,
+"Honestly you're being offered employee compensation for founder risk and founder skill. You know this or you wouldn't ask.
+
+You inherit all the risk in a fintech company with an MVP a studio couldn't finish. You'd be handling payments and compliance and this is high risk as well as being the only tech person through scale with no real decision weight.
+
+That idea is not validated. 150 signups is meaningless it's people filling a form. Curiosity at best, more likely noise.
+
+For me, I'd walk without a full restructure. If you were my friend I'd advise for 25-35% with owner dilution and others hold, and to walk if they won't move beyond 20. Consider you're funding your own risk. I can't evaluate that; I have no family and only run businesses so that's table stakes for me.",grounded,
+"here's no stage here, he's trying to get you to work for free on something that probably won't work. If he could do it without you, he would. He vibe coded something, showed people might be interested in paying for it and he's trying to bring you on to do the hardest technical part for free while barely giving you any equity.
+
+This could be reasonable if he was also paying you a market salary, it's completely unreasonable if he can't pay you. It's actually pretty insulting.",grounded,
+Dinosaurs had eggs,noise,
+"This is the unicorns and rainbows version: 
+
+Document how they're using it, the important features according to each group or use case, and eventually spin off a second product so you can give each group their optimal version of the tool.
+
+The documentation will be important to whomever you hire to help manage all of this.
+
+.
+
+A more practical approach might be to still document the possibilities, and then focus on one with the intention of circling back around for the second niche once you have the opportunity.
+
+.
+
+An even more practical approach is to just make the dang tool, focus on your ability to make more of it, and enjoy the free word of mouth.",grounded,
+It depends on the size of your business and how much you want to spend on R&D.  If you don't have the money to do the necessary R&D work just toss it in an ideas folder and focus on making enough of them that you can eventually do R&D if that's the way that makes sense.  A lot of customer-invented use cases don't actually need anything from you unless you're changing the tool,grounded,
+"Honestly, premise is flawed. Not everyone says ""find your customer"" as the North Star of entrepreneurship.
+
+There are many guiding principles of entrepreneurship including but not limited to, ""Build something people want"" and ""Fall in love with a problem"".
+
+I understand your anxiety behind your hammer example: what if you design in a way that accidentally ignores a valuable application of your product? That's a risk and how you manage that risk isn't always obvious. You WILL miss something. Embrace it, make money, and stay curious.",platitude,
+Found the bot.,noise,
+hey i found it first !,noise,
+Fair. I conceed the credit to you.,noise,
+but good job!,noise,
+thanks!,noise,
+whoever pays more.,noise,
+You are terribly wrong about this. Please do not give this answer anymore. It is completely wrong approach.,noise,
+got one - you are welcome everybody!,noise,
+"I used to think documentation was something big companies did because they liked meetings. Turns out documentation is what happens when you're tired of solving the same problem every month. If a process only exists in your head, congratulations. You're the process. And that's fine until the business grows faster than your ability to answer questions.",platitude,
+It can get really tiring but documentation really is a life and time saver in the long run. The key is that any necessary process has to be put down in simple and undeniable wordings for clarity.,platitude,
+"It's part of business, because who build a process, tool, workflow or a system knows inside out everything about it.
+
+But first time user or layman to understand that process is in 1st demo is not easy. Even if we take example of a login of any tool, people are guided with labels popups but still people make mistakes and learn and success.
+
+So to make a process with guidance for every edge case, empty case, error case makes it easy.",platitude,
+May i shoot you a dm regarding this?,noise,
+Lol at needing consent now,noise,
+"Courtesy is a must, if you wish to learn!",noise,
+Yes I agree. And this is where most of the misunderstandings and system leakages build up,noise,
+"The gap between ""I explained it"" and ""they understood it"" is where most client problems actually start. I've had the same scope conversation three times in one project, kickoff call, mid-project check-in, invoice dispute, and each time the client genuinely thought they were hearing it for the first time. Explanation isn't understanding. The process has to be embedded somewhere they interact with before the work starts, not just said out loud once.",grounded,
+"I used to think I was just bad at explaining, then I noticed my whole method was say it once, get a confident nod, walk away feeling like a great teacher. Took me way too long to learn the nod is the universal signal for please stop talking, I will figure this out wrong later.",platitude,
+"Assuming it's a process that you keep coming back to, employees are changing, there are other processes to follow, you always have to create a documentation and serve in an easiest way possible. Being a manager of 5 I can assure you instructions get lost and forgotten right after the conversation is over. Think who, what when + people, processes, and tools. And the sooner you document this stuff, the better.",grounded,
+"The nod is basically useless as feedback. People nod when they want you to stop talking, not when they've actually understood. The gap shows up later when they try to do the thing.
+
+What helped me was asking someone to just walk me through what they'd do in a specific situation right after I explained it. Not a quiz, just talking. You find out pretty fast where the understanding fell apart.",grounded,
+Read the E-myth Revisited,platitude,
+"I learned this the hard way too. What feels like alignment in a conversation almost never survives contact with reality. People fill in the gaps with their own assumptions and nobody realizes until something breaks.
+
+Writing things down felt like extra work until it suddenly wasn't optional anymore.",platitude,
+"Same thing happened to me with client onboarding. Everyone had their own version of ""the process"" and stuff kept falling through cracks. What finally fixed it was recording a Loom of me doing the thing once, then writing a one-page checklist from that video. Took 30 minutes. Weird how we resist documenting stuff because it feels like busywork, but its the cheapest insurance against chaos as you grow.",grounded,
+"The real fix is a written SOP with one owner per step, not just a doc that explains the process in general. Conversations create ten versions of the same truth, a single source kills that. so many of my clients have done this, oneclient, in 1.5 years went from 70k/mo to 104k/mo. Lmk how your first draft works out.",grounded,
+"wrote my booth setup down after watching my Saturday helper do it differently every week.
+
+should have started there.",grounded,
+"solid post. curious though, did the misalignment show up more with clients or with your internal team? because those are pretty different problems even if the root cause looks the same",platitude,
+"This is true, additionally, explaining the ""why"" and the logic behind the process will help people understand it deeper, stick to it, and remember it more intuitively, while also opening the process up to improvement via feedback from your workforce!
+
+You go from being top down and trying to get people in line, to the people telling you how you can improve the company and becoming an invaluable asset to the companies development and growth.",platitude,
+karma,noise,
+"The part that helped me was turning the explanation into a checklist instead of repeating it live every time. If someone misses a step, you can point to the process and improve the step, not have the same conversation again.",grounded,
+"so true. i repeat same thing to clients 3-4 times minimum. started recording short videos instead, saves a lot of time",grounded,
+How do you make great documentation?,noise,
+I see a lot of founders making videos/looms explaining the process.. sometimes it takes a few times for people to “get it.”,platitude,
+just do an mvp. so easy nowadays.,noise,
+true,noise,
+"While you've tried to make this block sound relevant to the target group, it still doesn't speak the language that would make the reader stop. Little to no voice of customer.
+
+Adding that will do wonders for you.",grounded,
+Hand it to Claude or ChatGPT and ask for five version more focused on customer,platitude,
+"I think you mean, ""Hand it back to Claude or ChatGPT"".",noise,
+Yeah I kind of thought that,noise,
+OP just posted AI slop,noise,
+"spot on, theres no mirror for the reader in it right now",platitude,
+"This text gives me a shattered signal. Do you want to coach me because I feel lonely. Do you want to say: sell first and then build? So what's the product or service you are building? If we know, we can give you better feedback.",platitude,
+"I think it's smart to focus on one. Otherwise they both don't feel like it's really for them. You can also think of an assessment upfront. The outcome determines the next step, so you can personolize this.",grounded,
+"Honestly, the last line is the strongest part.
+
+I think a lot of founders will relate to that.
+
+The only thing missing for me is a clearer connection between the emotion and the actual product.",platitude,
+"I'd be careful using this on a landing page. It reads more like a founder therapy post than copy aimed at a customer. the writing is strong, but after reading it, I still don't know what you do or why I should care. If your audience is founders, I'd tighten it up and get to the problem you solve much sooner.",grounded,
+"The line that stood out to me was, ""Am I building something real, or am I just very busy?"" That's a question a lot of founders wrestle with. I'd keep that and cut some of the other lines around it so the core message hits harder.",grounded,
+"Uhm i guess, Ai doesnt solve all issue. Its basically like having an expert coder for almost free at your side. But all other challenges of entrepreneurship still remain",platitude,
+"I am building something in this space, so full disclosure. However the problem is real and you are not alone. What helps is finding communities full of people that are venting about the problem you're solving. Someone commenting, ""I wish something did X"" with no idea you exist. That validates your idea and gives you that bit of hope you need to keep going",grounded,
+"Tell me more about what you are trying to create. Is it a software product / app? community group? Membership org? Meetup style event? Forum? 1:1 Coaching? The product will help define the message, and the ICP guides the Product-Market Fit. So it all ties together.",platitude,
+"As a developer who has spent long nights in front of the screen, I can tell you that the text accurately describes that gap between writing code and knowing if you are actually delivering value to the user. It hits the nail on the head with the feeling.
+
+For a landing page, my advice is to shorten the opening lines. Attention spans on the web are minimal. The question about whether you are building something real or just staying busy is brilliant, so focus on making that phrase stand out.",grounded,
+Sure thing let us know! Allison,noise,
+IMO this reads like another LinkedIn post made by AI.,noise,
+"I like the direction for sure, but not entirely sure what it makes the land page about. Is it coaching? A founder community?
+
+Like others mentioned, the ending ""Am I building something real, or am I just very busy?"" hit home and I think would connect with a lot of founders.",platitude,
+"Demand validation, antennas out. outreach spend time and energy on understanding 100 types of pains and build 1,2 products around it",platitude,
+"It maybe a little misdirecting from what you're actually trying to say. But it resonates with me as someone who does the same, but it doesn't resonates with the people who you try to reach with your solution.",platitude,
+"The loneliness part lands. The ""very busy vs building something real"" line especially, that's the question that actually keeps founders up, not the to-do list.
+
+One thing I'd watch for on a landing page specifically, this reads more like an essay than copy that converts. Powerful as a blog post or a Twitter thread, but if it's the first thing visitors see, you risk losing people who are scanning for what the product does before they connect emotionally with the story. Might work better as an ""About"" or founder story section, with the actual landing page leading with what problem you solve and for who.",grounded,
+Test ur shit early and be willing to kill the bastard if need be. Don't be married to your ideas,platitude,
+"This is too long for a landing page. Most landing pages are:
+One direct headline
+A small one sentence addition
+
+Then several small paragraphs about the benefits with a header and a small paragraph.
+
+At least that's how they go in tech. Your structure seems outdated like something people would do ten years ago.",grounded,
+"The line ""am I building something real or just very busy"" hits hard, that's the one that'll stick with people. As landing page copy though it might be too heavy for a hero section, this reads more like something a founder relates to after they've already bought in, not something that converts a cold visitor. Could work great as an about page or a founder letter instead.",grounded,
+"that line ""am i building something real or just very busy"" is a gut punch. keep that.
+
+but cut the rest. it reads way too much like a linkedin influencer post. when people land on a page they want to know what you actually do in 3 seconds, not read an essay about the existential dread of being a founder. use that last line as a subhead and get straight to the point.",grounded,
+"This copy hits hard because it names the specific isolation most founder content glosses over. The line about friends thinking you have made it is particularly strong - that gap between how others see you and what you actually feel is something founders carry silently for years. For landing page use, I would tighten the ending slightly. The question Am I building something real, or am I just very busy lands hard, but it might work better if it bridges directly into what your product offers. Right now it ends on the problem without the handoff to solution. What does it actually give founders - community, clarity, some form of accountability?",grounded,
+as a dev i feel this in my bones tbh. spent years thinking the hard part was building and then realized nobody cares about the thing i built because i never stopped to figure out if anyone actually wanted it. the shift for us was treating distribution as a skill you build not a switch you flip after launch. we started spending 30% of our time on just talking to potential users before writing a single line of code and it changed everything. the building is the easy part once you know what to build. fr we learned this the hard way lol,grounded,
+"This hits because it's true. I'm a solo founder building infrastructure software. Wrote the core system in 90 days for under $900. Filed five patents. Got into standards boards. Built the product, shipped it, got real users on it.
+
+And the hardest part was never the code. It was sitting with the silence after you ship something and nobody claps. The gap between ""this works"" and ""this matters"" is where most founders quietly break.
+
+For your landing page: the copy is strong but it reads like a journal entry right now. Landing pages need to move the reader from ""I feel seen"" to ""I know what to do next."" You've nailed the first half. The second half is missing. What's the action? What do you want someone to do after they feel that gut punch? If the answer is just ""sign up,"" the emotional weight of the copy will actually work against you because the ask feels too small for the moment you just created.",grounded,
+your right,noise,
+"ough early feedback loops and testing minimum viable products is non negotiable. True impact comes from solving genuine pain points in a way that resonates with a clear target audience. Always build for their needs, not just your brilliant ideas, and be ready to pivot when data dictates. Ego is the enemy of progress.",platitude,
+Yes every word you said is correct . I built my app it is the easiest step but what no one have his opinion about me and at the corner I ask is my masterpiece is useful or just another app,noise,
+"The difference between motion and progress is the difficult thing to see when you are inside.
+
+As a visitor, I would connect with the emotions, also want to understand what you are helping me to do? Who are you speaking to here - founders, startup or investors? I think that's the piece I'm missing..",platitude,
+"From my perspective what you wrote hit hard.
+
+Even though I'm in a very early stage (vision + system mapping for a new type of social experience platform), a lot of what you wrote is extremely relatable.
+
+Especially, ""holding the entire system in your head"" and ""having zero external confirmation that what you're building actually matters yet""
+
+That uncertainty is very real when you're working in anything even slightly category-defining. There's no clear benchmark, no obvious ""this is working,"" and you end up constantly self-checking whether you're building something meaningful or just staying busy.
+
+That emotional is something I think most builders will recognize immediately.
+
+For me, I'm currently in the vision stage of mapping out an online platform I intend to build.
+
+It's in tech, but I don't come from a tech background (psychology and education). So I'm basically building into a space I didn't formally come from, which adds another layer of uncertainty on top of the normal ""early builder"" experience.
+
+What I'm working toward is a new kind of online social experience (less focused on consumption or extraction, and more on interaction, relationships, and how people can take what happens inside a digital environment and actually apply it into real-world connections and outcomes).
+
+As a result, I've also been sitting in a very similar emotional space to what your post describes (that worry of building something without clear external validation, and not always knowing whether the direction will resonate when it finally meets real users).
+
+So your landing page actually mirrored a lot of the internal and external questions I've been dealing with while building.",noise,
+"the building part is rarely the problem - most people who fail aren't bad builders; they just ever got enough signal from real people before going too deep
+
+the copy works because it names a feeling most founders have but never say out loud, that's what makes people stop scrolling",platitude,
+"This is me, 0 sales and building various apps
+
+At least the kids and family are having fun with my apps and website
+
+I did factor this in and still work full time, so my side business is exactly that, a side hobby with potential to make sales. Right now I'm creating content and updating my apps, learning some marketing to direct users to my website.",noise,
+"that line ""the next move is the right one, or just the loudest one in your head"" is painfully accurate. the technical side gets easier over time, honestly. you develop patterns, intuition, muscle memory. the strategic uncertainty never really goes away though. and i think that's the part people don't warn you about.
+
+the loneliness is real too. you can be surrounded by people who ""get it"" conceptually and still feel like you're doing the actual reckoning alone. what helps, at least in my experience, is cutting the introspection time and just putting something in front of a real person who has the problem you're solving. their reaction tells you more than a week of thinking.",platitude,
+"""am i building something real or am i just very busy"" is the most honest thing i've read about building in a while
+
+the loneliness part is what nobody talks about. you're making decisions that affect everything and the people around you either don't understand them or have a stake in the outcome. so you just sit with it.",noise,
+"I'd look beyond just revenue and profit.
+
+The key questions for me would be:
+
+Can the numbers be trusted?
+Is revenue repeatable or one-off?
+How dependent is the business on the current owner?
+Are the processes documented or just in someone's head?
+Are customers concentrated in a few accounts?
+Can staff, suppliers, systems, and customer relationships transfer cleanly?
+
+A business can look good on paper but still be risky if it falls apart when the owner leaves. Buyers are really looking for confidence that the earnings can continue after the handover.",noise,
+"This is exactly what I'm discovering right now.
+
+Building the website was hard, but at least I knew what to do next. Getting people to actually care that it exists feels 10x harder",noise,
+"I get what you've said...but what context are you building around that makes you think, this can be in a landing page.
+
+I don't know what the landing page is about - what you're offering, but I can tell you, this will just make the page unnecessarily long.",platitude,
+"that's good, use Claude AI.",noise,
+"I think it's well written, but for a landing page I'd want to know what you actually do much sooner. The copy creates emotion and captures a real founder struggle, but it spends a lot of time on the problem before explaining the solution.",platitude,
+"The copy does its job up to a point. Founders read it and recognize themselves, which is hard to pull off.
+
+But it stops right before the part that matters. ""Am I building something real or just very busy"" is a strong line, and then it just... ends. The reader is sitting with that feeling and there's nowhere to go. You need one more sentence that signals you've been through this and know what's on the other side. Right now it reads like someone who gets the problem. For a coaching page, it needs to read like someone who's worked through it.",grounded,
+I don't think potential users of your product care about your feelings. Get them something to use and quickly. You only have like 10 seconds to draw them in.,platitude,
+"as a developer, this accurately captures the feeling when you know your working on something real but still have that gut feeling that this all will fail and that it wont even be a good product",noise,
+how will reddit fight ai bots? that is my question.,noise,
+Elon used to describe his entrepreneurship journey: It's like gaping into the abyss while eating glass...,noise,
+"The uncomfortable part is that most of the feedback in subs like this comes from other founders, not from anyone who'd actually pay you. People are polite, half of them are quietly selling their own thing, and 'looks great, would use it' costs nothing to type. The only feedback worth much comes from people who already spend money on the problem you solve. A bunch of strangers giving you a thumbs up feels like validation but it's mostly noise.",grounded,
+"exactly. a thumbs up from another founder means nothing if they are not the one pulling out a credit card. since your tool is for renovations, pull a list of 40-50 local contractors and cold email them asking for ten minutes to tear your app apart. you might only get 2-3 calls booked out of that batch, but that feedback is actual signal instead of polite noise.",grounded,
+"Agreed. It's interesting, at this point in my own process of building a business I've come to be most excited about critical feedback. Can be hard to have a thick skin with it some days, but it's always what I appreciate MUCH more as it tells me what to improve. Compliments without payment tell me little to nothing. Criticism at least gives me something to work with.",grounded,
+"For honest critical feedback, niche subreddits where your actual target users hang out tend to give sharper input than general entrepreneur subs, people there are reacting as users not as fellow founders being polite. r/SideProject is decent for founder-to-founder feedback specifically. For renovations, something like r/HomeImprovement or contractor-focused communities might give you the real user reaction if that's your audience.",grounded,
+"Skip posting in communities and go straight to contractors and renovation companies directly. Call 10-15 people in your area doing renovations, ask if you can show them something and get 15 minutes of feedback. Most will say yes if you're respectful of their time. That's way more valuable than generic internet feedback because you'll hear honest objections and see where they get confused using it.",grounded,
+"Real feedback which matters is from the real users. So find real users give trial period offer, and for constructive feedback back with data and real use case, extend the free period for another 3-6 months.",grounded,
+"In my opinion, finding highly relevant people on LinkedIn and offering them a generous 3 month paid plan for free to test your product does really well for B2B niches specially.
+
+For consumer products, finding niche subreddits relevant to you (not founder and entrepreneur subreddits), and offering real value and seeking genuine feedback, rather than trying to sell right away.",grounded,
+"I'd start by talking to the people you expect to buy it, rather than seeking general startup feedback. Broad feedback can be useful, but it often turns into opinions from people who'll never become customers. If it's aimed at renovation businesses, spend time speaking with owners, estimators, project managers, and anyone who would use it day to day. Even 10 to 15 honest conversations can tell you more than a few hundred generic comments online. I'd also pay close attention to whether they're willing to change an existing process, because that's usually the harder part than whether they like the idea.",grounded,
+I'd make the ask very specific: show a 30-second walkthrough and ask where they'd hesitate or what they'd need before paying. Broad 'any feedback' usually gets vague answers.,platitude,
+People like r/Renovation or even local contractor Facebook groups tend to be pretty vocal about what tools actually solve their problems.,noise,
+That feedback is probably more valuable than anything a forum would give you.,noise,
+Reddit actually works well for this if you find the right subreddits.,noise,
+"Most are pretty open to a quick call if you frame it as ""I want your opinion"" rather than a pitch.",platitude,
+That changes the kind of feedback you can realistically get.,noise,
+The people there are used to giving structured feedback on early stage stuff.,noise,
+People there actually take time to give real feedback not just encouragement.,platitude,
